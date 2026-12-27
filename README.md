@@ -1,6 +1,6 @@
-# AI SDLC: The AI-Native Software Engineer in the Agentic Era---OM my personal    
+# AI SDLC: The AI-Native Software Engineer in the Agentic Era
 
-## Accountable: the course project fork om
+## Accountable: the course project
 
 ![An alien holds a model ship by Tower Bridge at sunrise](assets/accountable.jpg)
 
