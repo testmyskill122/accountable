@@ -1,4 +1,4 @@
-# AI SDLC: The AI-Native Software Engineer in the Agentic Era---OM
+# AI SDLC: The AI-Native Software Engineer in the Agentic Era---OM my personal    
 
 ## Accountable: the course project
 
